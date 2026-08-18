@@ -1,9 +1,15 @@
-# Static preview build: serves the Our Journey memory site with nginx.
-FROM nginx:alpine
+# Preview build: serves the Our Journey memory site, and the Autonoma
+# environment-factory endpoint the end-to-end tests seed through.
+FROM node:22-alpine
 
-COPY . /usr/share/nginx/html/
+WORKDIR /app
 
-# The site's entry page has a space in its name, so expose it as the index.
-RUN cp "/usr/share/nginx/html/Our Journey.dc.html" /usr/share/nginx/html/index.html
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev
 
+COPY . .
+
+ENV PORT=80
 EXPOSE 80
+
+CMD ["node", "server/index.js"]
