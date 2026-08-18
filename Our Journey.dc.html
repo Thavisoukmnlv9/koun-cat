@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #EFE7D7; color: #3A342B; -webkit-font-smoothing: antialiased; }
+  a { color: #B4523F; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: #8F3C2C; }
+  @keyframes jw-sway { 0%,100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+  @keyframes jw-fadein { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes jw-turn { from { transform: rotateY(-88deg); opacity: .55; } to { transform: rotateY(0deg); opacity: 1; } }
+  @keyframes jw-turn-back { from { transform: rotateY(72deg); opacity: .55; } to { transform: rotateY(0deg); opacity: 1; } }
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;background-color:#EFE7D7;background-image:radial-gradient(circle at 18% 12%, rgba(255,252,244,.85), transparent 45%),radial-gradient(circle at 82% 78%, rgba(214,197,168,.5), transparent 50%),repeating-linear-gradient(94deg, rgba(160,140,110,.05) 0 2px, transparent 2px 7px);font-family:'EB Garamond',Georgia,serif;overflow-x:hidden;">
+
+  <header style="max-width:1040px;margin:0 auto;padding:clamp(56px,9vw,120px) 24px clamp(30px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr);gap:34px;justify-items:center;text-align:center;">
+    <p style="margin:0;font-family:'Courier Prime',monospace;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#9C8A6E;">a small archive, kept by hand</p>
+    <h1 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(60px,13vw,132px);line-height:.92;color:#2E2921;letter-spacing:-.01em;">Our Journey</h1>
+    <p style="margin:0;max-width:30ch;font-size:clamp(18px,2.4vw,22px);line-height:1.55;color:#5A5142;text-wrap:pretty;font-style:italic;">Ten stops, so far. Scroll slowly — and tap any postcard to read what's written on the back.</p>
+    <div data-reveal="" data-rot="-1.6" style="position:relative;margin-top:6px;width:min(78vw,300px);opacity:0;transform:translateY(26px) rotate(-6deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+      <div style="position:absolute;top:-15px;left:50%;margin-left:-52px;width:104px;height:28px;background:rgba(228,214,183,.7);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.16);transform:rotate(-3deg);z-index:2;"></div>
+      <div style="background:#FCF9F1;padding:12px 12px 44px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 20px 34px -22px rgba(70,50,30,.5);">
+        <img src="assets/n2.jpeg" alt="Us" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+        <p style="margin:12px 0 0;font-family:'Caveat',cursive;font-size:26px;color:#4A4234;">us, then</p>
+      </div>
+    </div>
+    <div aria-hidden="true" style="width:1px;height:70px;background:linear-gradient(#C9B896,transparent);"></div>
+  </header>
+
+  <main style="position:relative;max-width:1040px;margin:0 auto;padding:0 24px 40px;">
+    <div aria-hidden="true" style="position:absolute;top:0;bottom:120px;left:50%;width:0;border-left:1px dashed rgba(150,128,96,.45);"></div>
+    <div style="position:relative;display:flex;flex-direction:column;gap:clamp(64px,9vw,132px);">
+
+      <article data-reveal="" data-rot="-2.1" data-screen-label="01" style="align-self:flex-start;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(-7deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-14px;left:22px;width:92px;height:26px;background:rgba(228,214,183,.68);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.15);transform:rotate(-5deg);"></div>
+            <div style="position:absolute;top:-12px;right:18px;width:80px;height:24px;background:rgba(228,214,183,.6);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(6deg);"></div>
+            <img src="assets/m20.jpeg" alt="Where it started" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">March 2022</span><span>Coffee shop, downtown</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">Where it started</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">You walked in late, apologising with that smile.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no.&nbsp;01</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Mar '22</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">I still remember the song playing when you walked in. I didn't know then that one coffee would turn into hundreds more with you.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="1.8" data-screen-label="02" style="align-self:flex-end;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(6deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;left:50%;margin-left:-46px;width:92px;height:26px;background:rgba(228,214,183,.66);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.15);transform:rotate(2deg);"></div>
+            <img src="assets/n1.jpeg" alt="First trip together" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">July 2022</span><span>Vang Vieng</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">First trip together</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Getting lost on the way there turned out to be the best part.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 02</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Jul '22</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">Two wrong buses, one shared umbrella, and you laughing at me the whole way. I'd take every wrong turn again.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="-1.4" data-screen-label="03" style="align-self:flex-start;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(-6deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;right:26px;width:86px;height:25px;background:rgba(228,214,183,.62);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(-7deg);"></div>
+            <img src="assets/n4.jpeg" alt="The flowers" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">October 2022</span><span>Your doorstep</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">The flowers</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">You held them like they were the whole day.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 03</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Oct '22</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">Write the real one here — what the flowers were for, and what you said when you handed them over.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="2.2" data-screen-label="04" style="align-self:flex-end;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(7deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-14px;left:24px;width:90px;height:26px;background:rgba(228,214,183,.66);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.15);transform:rotate(4deg);"></div>
+            <img src="assets/n6.jpeg" alt="The waterfall detour" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">February 2023</span><span>Tad waterfall</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">The waterfall detour</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Loud water, cold spray, and you kissing me anyway.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 04</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Feb '23</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">We drove further than we meant to and stayed longer than we planned. Best kind of mistake.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="-2.4" data-screen-label="05" style="align-self:flex-start;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(-5deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;right:22px;width:88px;height:25px;background:rgba(228,214,183,.62);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(-4deg);"></div>
+            <img src="assets/n3.jpeg" alt="Songkran, soaked" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">April 2024</span><span>Songkran, in the street</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">Soaked, laughing</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Powder on my face, water everywhere, you unbothered.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 05</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Apr '24</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">You wiped my face like it was your job. Half the street was watching. I didn't mind at all.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="1.5" data-screen-label="06" style="align-self:flex-end;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(6deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;left:50%;margin-left:-44px;width:88px;height:25px;background:rgba(228,214,183,.64);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(-2deg);"></div>
+            <img src="assets/m09.jpeg" alt="The table we kept going back to" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">November 2022</span><span>Our usual table</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">Our usual table</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Same restaurant, same order, never boring.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 06</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Nov '22</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">We have a table we keep going back to. One day someone will ask how long we have been coming, and the answer will be embarrassing.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="-1.8" data-screen-label="07" style="align-self:flex-start;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(-6deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-14px;right:24px;width:90px;height:26px;background:rgba(228,214,183,.66);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.15);transform:rotate(5deg);"></div>
+            <img src="assets/m19.jpeg" alt="The month that was hard" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">March 2024</span><span>Wherever you were</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">The month that was hard</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">We got through it the way we get through things — together.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 07</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Mar '24</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">I keep this one in because it's part of the story too. You stayed. So did I. That told me everything.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="2.4" data-screen-label="08" style="align-self:flex-end;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(7deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;left:26px;width:86px;height:25px;background:rgba(228,214,183,.62);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(-6deg);"></div>
+            <img src="assets/m14.jpeg" alt="The mountains, again" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">January 2024</span><span>Vang Vieng</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">The mountains, again</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Cold morning, red hoodie, the same view we keep coming back for.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 08</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Jan '24</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">We stood on that balcony and said almost nothing for ten minutes. It was the best part of the trip.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="-1.2" data-screen-label="09" style="align-self:flex-start;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(-7deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-13px;right:28px;width:84px;height:25px;background:rgba(228,214,183,.6);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.14);transform:rotate(4deg);"></div>
+            <img src="assets/m18.jpeg" alt="The day we said yes" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">15 November 2023</span><span>Home, with everyone</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">The day we said yes</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Gold, flowers, and money falling everywhere.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 09</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">Nov '23</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">Everyone we love in one room, and the only person I was looking at was you.</p>
+          </div>
+        </div>
+      </article>
+
+      <article data-reveal="" data-rot="1.2" data-screen-label="10" style="align-self:flex-end;width:min(88vw,430px);perspective:1600px;opacity:0;transform:translateY(40px) rotate(5deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+        <div data-flip="" style="position:relative;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.4,.05,.2,1);cursor:pointer;">
+          <div style="position:relative;background:linear-gradient(160deg,#FCF9F1,#F3ECDC);padding:20px 20px 24px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;">
+            <div style="position:absolute;top:-14px;left:50%;margin-left:-48px;width:96px;height:27px;background:rgba(228,214,183,.68);backface-visibility:hidden;box-shadow:0 2px 5px rgba(70,50,30,.15);transform:rotate(-3deg);"></div>
+            <img src="assets/m17.jpeg" alt="Today" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#E8E0D0;" />
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#96856B;">
+              <span data-date="">Today</span><span>Right here</span>
+            </div>
+            <h2 style="margin:8px 0 6px;font-family:'Caveat',cursive;font-weight:600;font-size:34px;line-height:1.05;color:#2E2921;">Today</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#5A5142;text-wrap:pretty;">Which is why I made you this.</p>
+            <p style="margin:14px 0 0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;">tap to read the back</p>
+          </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F7F1E3,#EFE6D2);padding:26px 26px 24px;box-shadow:0 22px 38px -24px rgba(70,50,30,.5);backface-visibility:hidden;transform:rotateY(180deg);display:flex;flex-direction:column;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed rgba(150,128,96,.5);padding-bottom:10px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">
+              <span>postcard no. 10</span>
+              <span style="border:1px solid rgba(180,82,63,.5);padding:4px 7px;color:#B4523F;white-space:nowrap;">today</span>
+            </div>
+            <p style="margin:20px 0 0;font-family:'Caveat',cursive;font-size:clamp(22px,3vw,27px);line-height:1.38;color:#3A342B;text-wrap:pretty;">There's one more card after this one. Keep going.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <section data-reveal="" data-rot="0" data-screen-label="the album" style="max-width:1040px;margin:0 auto;padding:clamp(40px,7vw,90px) 24px clamp(20px,4vw,50px);display:flex;flex-direction:column;align-items:center;gap:22px;opacity:0;transform:translateY(36px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+    <p style="margin:0;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#9C8A6E;">and one album, image by image</p>
+    <h2 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(40px,7vw,72px);line-height:1;color:#2E2921;">The Album</h2>
+
+    <div data-book="" style="position:relative;width:min(94vw,900px);aspect-ratio:8/5;perspective:2400px;margin-top:10px;background:linear-gradient(180deg,#D8C9A8,#C9B892);box-shadow:0 30px 50px -30px rgba(70,50,30,.6);cursor:pointer;">
+      <div data-spread="0" style="position:absolute;inset:0;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">endpaper</p>
+          <p style="margin:0;font-family:'Caveat',cursive;font-size:clamp(20px,2.6vw,29px);line-height:1.35;color:#6B6152;text-wrap:pretty;">A photo on the right, and what I remember about it on the left. Turn the pages slowly.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;background:linear-gradient(200deg,#B4523F,#8F3C2C);justify-content:space-between;padding:clamp(20px,3vw,34px);">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(252,249,241,.8);white-space:nowrap;">private edition — one copy</p>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <p style="margin:0;font-family:'Caveat',cursive;font-size:clamp(32px,4.6vw,52px);line-height:1;color:#FCF9F1;">Us, in six<br />photographs</p>
+            <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(252,249,241,.75);">tap the page to open</p>
+          </div>
+        </div>
+      </div>
+      <div data-spread="1" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate one — keep childlike</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">Keep childlike</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">You drew hearts all over this one. I never took the stickers off.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m02.jpeg" alt="Keep childlike" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate one</p>
+        </div>
+      </div>
+      <div data-spread="2" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate two — the lantern night</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">Under the lanterns</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">A whole street of paper lanterns, and you still asked me to take one more photo.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m07.jpeg" alt="Under the lanterns" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate two</p>
+        </div>
+      </div>
+      <div data-spread="3" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate three — the krathong</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">What we wished for</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">You would not tell me what you wished for. I think I already know.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m08.jpeg" alt="What we wished for" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate three</p>
+        </div>
+      </div>
+      <div data-spread="4" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate four — the festival</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">Lights, and you</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">Half the town was out that night. I only remember the walk home with you.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m11.jpeg" alt="Lights, and you" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate four</p>
+        </div>
+      </div>
+      <div data-spread="5" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate five — the squish</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">Cheek to cheek</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">No occasion. Just a bad photo we both love, taken in a car park.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m06.jpeg" alt="Cheek to cheek" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate five</p>
+        </div>
+      </div>
+      <div data-spread="6" style="position:absolute;inset:0;display:none;">
+        <div style="position:absolute;top:8px;bottom:8px;left:8px;width:calc(50% - 12px);background:linear-gradient(160deg,#F7F1E3,#EDE4D0);box-shadow:inset -16px 0 24px -16px rgba(70,50,30,.4);box-sizing:border-box;padding:clamp(18px,2.8vw,34px);display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate six — 15 nov 2023</p>
+          <h3 style="margin:0;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.05;color:#2E2921;">The day it was official</h3>
+          <p style="margin:0;font-size:clamp(14px,1.7vw,17px);line-height:1.6;color:#5A5142;text-wrap:pretty;">Titi and Noknoy, printed with flowers in the corners. The photo I show people first.</p>
+        </div>
+        <div data-page-right="" style="position:absolute;top:8px;bottom:8px;right:8px;width:calc(50% - 12px);background:linear-gradient(200deg,#FCF9F1,#F2EBDA);box-shadow:inset 16px 0 24px -16px rgba(70,50,30,.4),0 10px 26px -16px rgba(70,50,30,.5);box-sizing:border-box;padding:clamp(14px,2.1vw,24px);display:flex;flex-direction:column;gap:10px;transform-origin:left center;">
+          <div style="flex:1;min-height:0;display:flex;">
+            <img src="assets/m03.jpeg" alt="The day it was official" style="display:block;width:100%;height:100%;object-fit:cover;background:#E8E0D0;" />
+          </div>
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;white-space:nowrap;">plate six</p>
+        </div>
+      </div>
+      <div aria-hidden="true" style="position:absolute;top:8px;bottom:8px;left:50%;width:14px;margin-left:-7px;background:linear-gradient(90deg,rgba(70,50,30,.22),rgba(70,50,30,.04) 45%,rgba(70,50,30,.22));z-index:40;pointer-events:none;"></div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:16px;margin-top:6px;">
+      <button type="button" data-book-prev="" style="font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#B4523F;background:transparent;border:1px solid rgba(180,82,63,.45);padding:11px 16px;cursor:pointer;white-space:nowrap;">back</button>
+      <span data-book-count="" style="font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#96856B;white-space:nowrap;">cover</span>
+      <button type="button" data-book-next="" style="font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#FCF9F1;background:#B4523F;border:1px solid #B4523F;padding:11px 16px;cursor:pointer;white-space:nowrap;">open the album</button>
+    </div>
+  </section>
+
+  <section data-reveal="" data-rot="0" data-screen-label="the ask" style="max-width:1040px;margin:0 auto;padding:clamp(30px,6vw,80px) 24px clamp(90px,14vw,180px);display:flex;flex-direction:column;align-items:center;gap:26px;opacity:0;transform:translateY(36px) rotate(0deg);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.75,.2,1);">
+    <p style="margin:0;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#9C8A6E;">one unsent letter</p>
+    <div data-envelope="" role="button" tabindex="0" aria-label="Open the letter" style="position:relative;width:min(92vw,520px);cursor:pointer;">
+      <div style="position:relative;background:linear-gradient(165deg,#F0E6D2,#E4D7BC);padding:clamp(28px,5vw,44px);box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 26px 44px -26px rgba(70,50,30,.55);overflow:hidden;">
+        <div data-flap="" style="position:absolute;top:0;left:0;right:0;height:0;border-left:calc(min(92vw,520px)/2) solid transparent;border-right:calc(min(92vw,520px)/2) solid transparent;border-top:130px solid #E8DBC1;transform-origin:top center;transition:transform 1s cubic-bezier(.5,.02,.2,1),opacity .6s ease;z-index:3;filter:drop-shadow(0 6px 10px rgba(70,50,30,.16));"></div>
+        <div data-letter="" style="position:relative;z-index:2;background:#FCF9F1;padding:clamp(24px,4vw,38px);box-shadow:0 14px 24px -18px rgba(70,50,30,.5);transform:translateY(14px);opacity:.999;transition:transform 1s cubic-bezier(.2,.75,.2,1);">
+          <p style="margin:0;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#96856B;">postcard no. 11 — blank on purpose</p>
+          <p data-question="" style="margin:18px 0 0;font-family:'Caveat',cursive;font-size:clamp(30px,5.2vw,46px);line-height:1.2;color:#2E2921;text-wrap:pretty;">So — will you come with me for the next ten?</p>
+          <p style="margin:16px 0 0;font-size:clamp(16px,2vw,19px);line-height:1.6;color:#5A5142;font-style:italic;text-wrap:pretty;">Replace this with your real ask. Trip, ring, question, plan — the card is yours.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+            <span style="font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#FCF9F1;background:#B4523F;padding:12px 18px;white-space:nowrap;">yes</span>
+            <span style="font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#B4523F;border:1px solid rgba(180,82,63,.45);padding:12px 18px;white-space:nowrap;">obviously yes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p data-envhint="" style="margin:0;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#A9977A;">tap the envelope</p>
+    <p style="margin:22px 0 0;font-family:'Caveat',cursive;font-size:26px;color:#6B6152;">— made by hand, for you</p>
+  </section>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;revealStyle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;straighten&quot;,&quot;rise&quot;,&quot;none&quot;],&quot;default&quot;:&quot;straighten&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Behavior&quot;},&quot;flipCards&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;},&quot;showDates&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
+class Component extends DCLogic {
+  componentDidMount() {
+    const root = this.el || document;
+    const revealMode = this.props.revealStyle ?? "straighten";
+    const flip = this.props.flipCards ?? true;
+    const showDates = this.props.showDates ?? true;
+
+    const items = Array.from(root.querySelectorAll("[data-reveal]"));
+    const show = (el) => {
+      const rot = revealMode === "straighten" ? (el.getAttribute("data-rot") || "0") : "0";
+      el.style.opacity = "1";
+      el.style.transform = "translateY(0) rotate(" + rot + "deg)";
+    };
+    if (revealMode === "none") {
+      items.forEach(show);
+    } else if (typeof IntersectionObserver === "function") {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
+        });
+      }, { rootMargin: "0px 0px -14% 0px", threshold: 0.15 });
+      items.forEach((el) => io.observe(el));
+      this._io = io;
+    } else {
+      items.forEach(show);
+    }
+
+    if (!showDates) {
+      root.querySelectorAll("[data-date]").forEach((n) => { n.style.visibility = "hidden"; });
+    }
+
+    this._onClick = (ev) => {
+      const env = ev.target.closest && ev.target.closest("[data-envelope]");
+      if (env) { this._openEnvelope(env); return; }
+      if (!flip) return;
+      const card = ev.target.closest && ev.target.closest("[data-flip]");
+      if (!card) return;
+      const open = card.getAttribute("data-open") === "1";
+      card.setAttribute("data-open", open ? "0" : "1");
+      card.style.transform = open ? "rotateY(0deg)" : "rotateY(180deg)";
+    };
+    root.addEventListener("click", this._onClick);
+    this._initBook(root);
+    this._onKey = (ev) => {
+      if (ev.key !== "Enter" && ev.key !== " ") return;
+      const env = ev.target.closest && ev.target.closest("[data-envelope]");
+      if (env) { ev.preventDefault(); this._openEnvelope(env); }
+    };
+    root.addEventListener("keydown", this._onKey);
+  }
+
+  _initBook(root) {
+    const book = root.querySelector("[data-book]");
+    if (!book || book.getAttribute("data-book-init") === "1") return;
+    book.setAttribute("data-book-init", "1");
+    const spreads = Array.from(book.querySelectorAll("[data-spread]"));
+    if (!spreads.length) return;
+    const count = root.querySelector("[data-book-count]");
+    const prev = root.querySelector("[data-book-prev]");
+    const next = root.querySelector("[data-book-next]");
+    const last = spreads.length - 1;
+    let page = 0;
+    const paint = (dir) => {
+      spreads.forEach((s, i) => { s.style.display = i === page ? "block" : "none"; });
+      const leaf = spreads[page].querySelector("[data-page-right]");
+      if (leaf && dir) {
+        leaf.style.animation = "none";
+        void leaf.offsetWidth;
+        leaf.style.animation = (dir > 0 ? "jw-turn" : "jw-turn-back") + " .78s cubic-bezier(.35,.05,.2,1) both";
+      }
+      if (count) count.textContent = page === 0 ? "cover" : "plate " + page + " of " + last;
+      if (prev) { prev.disabled = page === 0; prev.style.opacity = page === 0 ? ".35" : "1"; }
+      if (next) {
+        next.disabled = page === last;
+        next.style.opacity = page === last ? ".35" : "1";
+        next.textContent = page === 0 ? "open the album" : page === last ? "last plate" : "turn the page";
+      }
+    };
+    this._bookNav = (dir) => {
+      const n = Math.min(last, Math.max(0, page + dir));
+      if (n === page) return;
+      page = n;
+      paint(dir);
+    };
+    book.addEventListener("click", (ev) => {
+      const half = book.getBoundingClientRect();
+      this._bookNav(ev.clientX < half.left + half.width / 2 ? -1 : 1);
+    });
+    if (prev) prev.addEventListener("click", (e) => { e.stopPropagation(); this._bookNav(-1); });
+    if (next) next.addEventListener("click", (e) => { e.stopPropagation(); this._bookNav(1); });
+    paint(0);
+  }
+
+  _openEnvelope(env) {
+    if (env.getAttribute("data-open") === "1") return;
+    env.setAttribute("data-open", "1");
+    const flap = env.querySelector("[data-flap]");
+    const letter = env.querySelector("[data-letter]");
+    const hint = (this.el || document).querySelector("[data-envhint]");
+    if (flap) { flap.style.transform = "rotateX(-172deg)"; flap.style.opacity = "0.9"; }
+    if (letter) setTimeout(() => { letter.style.transform = "translateY(-6px)"; }, 380);
+    if (hint) hint.style.opacity = "0";
+    env.style.cursor = "default";
+  }
+
+  componentWillUnmount() {
+    const root = this.el || document;
+    if (this._io) this._io.disconnect();
+    if (this._fallback) clearTimeout(this._fallback);
+    root.removeEventListener("click", this._onClick);
+    root.removeEventListener("keydown", this._onKey);
+  }
+
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
