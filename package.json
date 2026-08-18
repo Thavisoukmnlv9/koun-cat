@@ -1,0 +1,20 @@
+{
+  "name": "our-journey-memory-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Our Journey (ການເດີນທາງຂອງເຮົາ) — an interactive memory website.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@autonoma-ai/sdk": "^0.2.9",
+    "@autonoma-ai/server-node": "^0.2.9",
+    "zod": "^4.4.3"
+  }
+}
